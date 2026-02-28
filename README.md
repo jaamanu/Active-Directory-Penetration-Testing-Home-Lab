@@ -40,14 +40,14 @@ This repository documents my journey of building and attacking a realistic corpo
 ### Virtual Machines
 | Machine | OS | Purpose | Credentials |
 |---------|-----|---------|-------------|
-| DC-01 | Windows Server 2019 | Domain Controller | Administrator:Password123! |
-| WS-01 | Windows 10 | Standard user workstation | mross:Welcome2025! |
-| WS-02 | Windows 10 | Developer workstation | jdoe:DevP@ss123 |
+| DC-01 | Windows Server 2022 | Domain Controller | Administrator:Ashanti@1979|
+| WS-01 | Windows 10 | Standard user workstation | jamanu:Platinum@2026! |
+| WS-02 | Windows 10 | Developer workstation | jdigson:InternalP@ss2027 |
 | KALI | Kali Linux | Attack platform | kali:kali |
 
 ## 🛠️ Tools Used
 
-- **Virtualization**: VMware Workstation / VirtualBox
+- **Virtualization**: VMware Workstation Pro
 - **Enumeration**: Nmap, BloodHound, PowerView, SharpHound
 - **Exploitation**: Impacket toolkit, Mimikatz, CrackMapExec
 - **Cracking**: Hashcat, John the Ripper
@@ -58,11 +58,11 @@ This repository documents my journey of building and attacking a realistic corpo
 ### Prerequisites
 - 16GB+ RAM (32GB recommended)
 - 100GB free disk space
-- Virtualization software (VirtualBox is free)
+- Vmaware or Virtualization software (free downloads)
 
 ### Step 1: Install Virtual Machines
 ```bash
 # Download evaluation copies from Microsoft
-- Windows Server 2019: https://www.microsoft.com/en-us/evalcenter/
+- Windows Server 2022: https://www.microsoft.com/en-us/evalcenter/
 - Windows 10: https://www.microsoft.com/en-us/software-download/
 - Kali Linux: https://www.kali.org/get-kali/
