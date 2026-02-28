@@ -20,7 +20,49 @@ This repository documents my journey of building and attacking a realistic corpo
 ## 🏗️ Lab Architecture
 
 ### Network Diagram
-
+[Attacker Machine] --- (NAT Network) --- [Domain Controller]
+(Kali Linux) (Windows Server 2022)
+|
+[Workstation 1]
+(Windows 10)
 
 # Active-Directory-Penetration-Testing-Home-Lab
 This repository documents my journey of building and attacking a realistic corporate Active Directory environment. The lab simulates a small company network with common misconfigurations, allowing me to practice real-world penetration testing techniques in a safe, legal environment.
+
+
+
+### Domain Information
+- **Domain Name**: `AshantiPlatinum.local`
+- **Domain Controller IP**: 192.168.100.10
+- **Workstation IP Range**: 192.168.100.50-60
+- **Attacker IP**: 192.168.100.100
+
+### Virtual Machines
+| Machine | OS | Purpose | Credentials |
+|---------|-----|---------|-------------|
+| DC-01 | Windows Server 2019 | Domain Controller | Administrator:Password123! |
+| WS-01 | Windows 10 | Standard user workstation | mross:Welcome2025! |
+| WS-02 | Windows 10 | Developer workstation | jdoe:DevP@ss123 |
+| KALI | Kali Linux | Attack platform | kali:kali |
+
+## 🛠️ Tools Used
+
+- **Virtualization**: VMware Workstation / VirtualBox
+- **Enumeration**: Nmap, BloodHound, PowerView, SharpHound
+- **Exploitation**: Impacket toolkit, Mimikatz, CrackMapExec
+- **Cracking**: Hashcat, John the Ripper
+- **Traffic Analysis**: Wireshark, tcpdump
+
+## 🚀 Setup Instructions
+
+### Prerequisites
+- 16GB+ RAM (32GB recommended)
+- 100GB free disk space
+- Virtualization software (VirtualBox is free)
+
+### Step 1: Install Virtual Machines
+```bash
+# Download evaluation copies from Microsoft
+- Windows Server 2019: https://www.microsoft.com/en-us/evalcenter/
+- Windows 10: https://www.microsoft.com/en-us/software-download/
+- Kali Linux: https://www.kali.org/get-kali/
