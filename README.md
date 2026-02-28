@@ -58,7 +58,7 @@ This repository documents my journey of building and attacking a realistic corpo
 ### Prerequisites
 - 16GB+ RAM (32GB recommended)
 - 100GB free disk space
-- Vmaware or Virtualization software (free downloads)
+- Vmware or Virtualization software (free downloads)
 
 ### Step 1: Install Virtual Machines
 ```bash
